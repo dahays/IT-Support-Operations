@@ -1,4 +1,3 @@
-# 🖥️ Northstar IT Support Operations
 ## 🛠️ Mission 01: The Misconfigured Workstation
 
 A hands-on IT support troubleshooting simulation for students learning IPv4 addressing, subnet masks, gateways, and DNS.
