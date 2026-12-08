@@ -77,7 +77,7 @@ A workstation in the Accounting department cannot access company resources. Stud
 
 **Primary skills:** IPv4 configuration, subnet masks, default gateways, DNS settings, network comparison, and methodical troubleshooting.
 
-**Mission instructions:** [The Misconfigured Workstation](https://github.com/dahays/IT-Support-Operations/blob/main/setup_mission01.sh)
+**Mission instructions:** [The Misconfigured Workstation](https://github.com/dahays/IT-Support-Operations/blob/main/Mission01.md)
 
 **Status:** Initial mission developed.
 
